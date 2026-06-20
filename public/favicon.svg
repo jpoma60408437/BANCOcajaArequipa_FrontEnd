@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <rect width="48" height="48" rx="10" fill="#009045"/>
+  <path d="M24 8 L38 16.5 V33.5 L24 42 L10 33.5 V16.5 Z" fill="none" stroke="#ffc20e" stroke-width="3"/>
+  <text x="24" y="29" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="15" fill="#ffffff">CA</text>
+</svg>
